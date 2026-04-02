@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# backend
+backend/.gradle/
+backend/build/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/playwright-report/
+frontend/test-results/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# optional local logs
+*.log
+
+# env
+.env
+.env.*

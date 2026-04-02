@@ -1,0 +1,9 @@
+<main class="page">
+  <h1>Anagram Checker</h1>
+  <app-anagram-check></app-anagram-check>
+  <app-anagram-matches></app-anagram-matches>
+
+  @if (errorMessage()) {
+    <p class="error">{{ errorMessage() }}</p>
+  }
+</main>

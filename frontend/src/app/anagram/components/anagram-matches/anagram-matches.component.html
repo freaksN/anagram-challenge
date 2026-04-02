@@ -1,0 +1,26 @@
+<section class="card">
+  <h2>Feature #2: Show previous anagrams</h2>
+
+  <label>
+    Input text
+    <input [(ngModel)]="lookupText" type="text" />
+  </label>
+
+  <button (click)="submit()" type="button">Find matches</button>
+
+  @if (matchesResult()) {
+    <p class="result">Matches for "{{ matchesResult()!.inputText }}":</p>
+
+    @if (matchesResult()!.matches.length === 0) {
+      <p class="result">No matches found.</p>
+    }
+
+    @if (matchesResult()!.matches.length > 0) {
+      <ul>
+        @for (match of matchesResult()!.matches; track match) {
+          <li>{{ match }}</li>
+        }
+      </ul>
+    }
+  }
+</section>

@@ -1,0 +1,24 @@
+<section class="card">
+  <h2>Feature #1: Check if two texts are anagrams</h2>
+
+  <div class="field-row">
+    <label>
+      First text
+      <input [(ngModel)]="firstText" type="text" />
+    </label>
+
+    <label>
+      Second text
+      <input [(ngModel)]="secondText" type="text" />
+    </label>
+  </div>
+
+  <button (click)="submit()" type="button">Check</button>
+
+  @if (checkResult()) {
+    <p class="result">
+      "{{ checkResult()!.firstText }}" and "{{ checkResult()!.secondText }}" are
+      <strong>{{ checkResult()!.anagram ? '' : 'not ' }}anagrams</strong>.
+    </p>
+  }
+</section>
